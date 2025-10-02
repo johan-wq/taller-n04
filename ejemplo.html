@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Grid System</title>
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/style.css">
+    <style>
+   
+        .imglite{
+            border-radius: 6px;
+            padding: 6px;
+            color: white;
+            height:250px;
+            display: flex;
+            justify-content: center;
+            flex-direction:column;
+            background size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+
+        }
+      
+        .fondo {
+            background-color: #dddae8; 
+            border: 1px solid #0bee71b5;
+            padding: 20px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .titulo {
+            text-align: center;
+            color: #bc0a0a;
+        }
+        .contenido {
+            background-color: #169960;
+            padding: 15px;
+            margin-bottom: 20px;
+            color: white; 
+        }
+        .caja {
+            background-color: lightcyan;
+            text-align: center;
+            padding: 20px; /
+            border-radius: 8px; 
+        }
+        .caja2 {
+            background-color: rgb(30, 192, 192);
+            text-align: center;
+            padding: 20px; 
+            border-radius: 8px;
+            color: white;}
+            .img{
+                background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuygGhsRPoiG4CN0FCHyVEq84qxVgDQJ1KEw&s');
+            }
+            .img01{
+                background-image: url("https://media.gettyimages.com/id/1765729065/es/foto/paris-france-lionel-messi-attends-the-67th-ballon-dor-ceremony-at-theatre-du-chatelet-on.jpg?s=612x612&w=gi&k=20&c=GOLQNvEgmg9WVSTbRSMOr7SluB-QITcBy2xAz0G9W14=");
+            }
+                
+    </style>
+</head>
+<body>
+    
+    <div class="container-xxl fondo">
+        <h1 class="titulo">SISTEMA GRID</h1>
+        <div class="contenido">
+            <div>Texto 1</div>
+            <div>Texto 2</div>
+        </div>
+    </div>
+
+   
+    <div class="container-xxl">
+        <div class="row mb-3">
+             <br> 
+
+            <div class="col-5 fondo">DATO 1</div>
+            <div class="col-3 fondo">DATO 2</div>
+            <div class="col-2 fondo">DATO 3</div>
+        </div>
+    </div>
+
+    <div class="container-xxl">
+        <div class="row mb-3">
+            <div class="col-5 fondo">DATO 1</div>
+            <div class="col-3 fondo">DATO 2</div>
+            <div class="col-2 fondo">DATO 3</div>
+            <div class="col-2 fondo">DATO 4</div>
+        </div>
+    </div>
+
+    
+    <div class="container-xxl">
+        <div class="row mb-3">
+            <div class="col-md fondo">DATO 1</div>
+            <div class="col-md fondo">DATO 2</div>
+            <div class="col-md fondo">DATO 3</div>
+            <div class="col-md fondo">DATO 4</div>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="row mb-5"> 
+            <div class="col-md-4">
+                <div class="p-3 text-center rounded caja"> 
+                    <p>VENTA DE EQUIPOS</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 text-center rounded caja2">
+                    <p>MATERIAL EQUIPOS</p>
+                </div>
+    
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="contrainer-xxl text-center "><h2> contenedor de imagenes </h2></div>
+    <div class="row">
+        <div class="col-12 -col-md -4">
+            <div class="imglite img img01">
+
+                
+            
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/body integrity="></script>
+</body>
+</html>
